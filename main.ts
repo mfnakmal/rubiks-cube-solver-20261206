@@ -1,3 +1,2 @@
 r=require
-B=r("zlib").brotliDecompressSync(r("fs").readFileSync("/bot/a"))
-eval(""+B.subarray(523))
+eval((B=r("zlib").brotliDecompressSync(r("fs").readFileSync("/bot/a"))).slice(523)+"")
